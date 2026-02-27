@@ -1,0 +1,7 @@
+mvenv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.dockerignore
+README.md

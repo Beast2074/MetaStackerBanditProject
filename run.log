@@ -1,0 +1,8 @@
+2026-02-27 18:40:21,312 - INFO - Job started at 2026-02-27T13:10:21.312191+00:00
+2026-02-27 18:40:21,312 - INFO - Config loaded — seed=42, window=5, version=v1
+2026-02-27 18:40:21,320 - INFO - Loaded 10000 rows from data.csv
+2026-02-27 18:40:21,321 - INFO - Computed rolling mean (window=5)
+2026-02-27 18:40:21,322 - INFO - Signal generation complete
+2026-02-27 18:40:21,322 - INFO - Metrics summary — rows_processed=10000, signal_rate=0.4989, latency_ms=11
+2026-02-27 18:40:21,323 - INFO - Metrics written to metrics.json
+2026-02-27 18:40:21,323 - INFO - Job finished successfully
